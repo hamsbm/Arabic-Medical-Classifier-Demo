@@ -50,7 +50,6 @@ After preprocessing, the dataset contains **52,507 records** across eight catego
 | Validation | 10,516 | Model comparison and tuning |
 | Test | 10,408 | Final evaluation |
 
-The original dataset splits are used. Validation and test records whose answer also appears in the training set are excluded to avoid inflated results.
 
 ## Project Workflow
 
