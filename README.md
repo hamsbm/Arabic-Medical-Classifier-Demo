@@ -12,12 +12,14 @@ The project compares several text classification approaches to simplify medical 
 
 ## Project Objectives
 
-- Apply Natural Language Processing to Arabic medical text.
-- Classify medical inquiries into eight medical categories.
+- Leverage Artificial Intelligence (AI) to support intelligent medical specialty classification.
+- Apply Natural Language Processing (NLP) to analyze Arabic medical text.
+- Automatically classify medical inquiries into eight medical categories.
 - Develop and compare Machine Learning and Deep Learning models.
-- Evaluate classification performance using multiple metrics.
-- Provide an accessible bilingual classification platform.
-
+- Evaluate model performance using multiple classification metrics.
+- Provide an accessible bilingual, AI-powered medical classification platform.
+- Support preliminary medical guidance and help users identify relevant medical specialties.
+  
 ## Dataset
 
 The project uses the Arabic Medical Q&A Dataset from Kaggle, which contains Arabic medical questions, doctors' answers, and category labels.
